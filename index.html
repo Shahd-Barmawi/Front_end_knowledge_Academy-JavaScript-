@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Simple Form Task</title>
+</head>
+<body>
+    <form name="BookMarkForm">
+        <div>
+            <label for="url">URL</label>
+            <input type="url" id="url" name="url" required>
+        </div>
+
+        <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th scope="col">url</th>
+                    <th scope="col">site name</th>
+                    <th scope="col">email</th>
+                    <th scope="col">password</th>
+                    <th scope="col">action</th>
+                </tr>
+            </thead>
+            <tbody class="data">
+            </tbody>
+        </table>
+
+
+        <button type="submit">Submit</button>
+    </form>
+    <script src="./main.js"></script>
+</body>
+</html>
